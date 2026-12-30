@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Candidatures</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://api.anthropic.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3f6f5" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101614" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Candidatures"><link rel="apple-touch-icon" href="icones/icone-180.png"><link rel="icon" type="image/png" href="icones/icone-192.png">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"></head><body>
+<svg hidden xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-jour" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></symbol>
+  <symbol id="i-offres" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-cv" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-candidatures" viewBox="0 0 24 24"><path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/></symbol>
+  <symbol id="i-reseau" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6M16 5a3.5 3.5 0 0 1 0 6.5M18 14.5c1.9.9 3 2.900 3 5.500"/></symbol>
+  <symbol id="i-veille" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7.500 9h6M7.500 13h6"/></symbol>
+  <symbol id="i-actualiser" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.500-3.500L4 9M4 4v5h5M4 13a8 8 0 0 0 14.500 3.500L20 15M20 20v-5h-5"/></symbol>
+  <symbol id="i-connexion" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.700 0l3-3A4 4 0 0 0 13 5.300l-1 1M14 10a4 4 0 0 0-5.700 0l-3 3A4 4 0 0 0 11 18.700l1-1"/></symbol>
+  <symbol id="i-ouvrir" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-masquer" viewBox="0 0 24 24"><path d="M4 4l16 16M9.900 5.200A10 10 0 0 1 12 5c5 0 8.500 4 9.500 7a13 13 0 0 1-2.600 4M6.300 6.800A13 13 0 0 0 2.500 12c1 3 4.500 7 9.500 7 1.600 0 3-.400 4.300-1M10 10a3 3 0 0 0 4 4"/></symbol>
+  <symbol id="i-voir" viewBox="0 0 24 24"><path d="M2.500 12C3.500 9 7 5 12 5s8.500 4 9.500 7c-1 3-4.500 7-9.500 7s-8.500-4-9.500-7z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-lu" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7"/></symbol>
+  <symbol id="i-garder" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></symbol>
+  <symbol id="i-carnet" viewBox="0 0 24 24"><path d="M6 3h13v18H6zM6 3v18M3.500 8h3M3.500 12h3M3.500 16h3M10 8h6M10 12h6"/></symbol>
+  <symbol id="i-reglages" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+  <symbol id="i-fermer" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+<a class="passer" href="#contenu">Aller au contenu</a>
+<header><div><h1 id="titre">Candidatures</h1><p id="sous-titre"></p></div>
+  <button type="button" id="synchro" hidden></button>
+  <button type="button" class="icone reglages" data-ecran="reglages" aria-label="Réglages"><svg aria-hidden="true"><use href="#i-reglages"/></svg></button></header>
+<nav aria-label="Écrans"><strong>Candidatures</strong>
+  <button type="button" data-ecran="jour"><svg aria-hidden="true"><use href="#i-jour"/></svg><span>Aujourd’hui</span><b class="nb"></b></button>
+  <button type="button" data-ecran="offres"><svg aria-hidden="true"><use href="#i-offres"/></svg><span>Offres</span><b class="nb calme"></b></button>
+  <button type="button" data-ecran="candidatures"><svg aria-hidden="true"><use href="#i-candidatures"/></svg><span>Candidatures</span><b class="nb"></b></button>
+  <button type="button" data-ecran="reseau"><svg aria-hidden="true"><use href="#i-reseau"/></svg><span>Réseau</span><b class="nb"></b></button>
+  <button type="button" data-ecran="veille"><svg aria-hidden="true"><use href="#i-veille"/></svg><span>Veille</span><b class="nb"></b></button>
+  <button type="button" data-ecran="carnet" class="grand"><svg aria-hidden="true"><use href="#i-carnet"/></svg><span>Carnet</span><b class="nb"></b></button>
+  <button type="button" data-ecran="cv" class="grand" hidden><svg aria-hidden="true"><use href="#i-cv"/></svg><span>CV</span><b class="nb"></b></button>
+  <button type="button" data-ecran="reglages" class="grand"><svg aria-hidden="true"><use href="#i-reglages"/></svg><span>Réglages</span><b class="nb"></b></button>
+</nav>
+<main id="contenu" tabindex="-1"><p id="alerte" role="alert" hidden></p><div id="ecrans"></div></main>
+<div id="message" role="status" hidden><span></span><button type="button"></button></div>
+<noscript>Cette app a besoin de JavaScript.</noscript>
+<script type="module" src="js/app.js"></script></body></html>
